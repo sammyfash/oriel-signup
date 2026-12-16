@@ -1,0 +1,50 @@
+/* Oriel sign-up tokens. Source of truth: DESIGN.md (stage 4, approved Warm paper). */
+:root {
+  /* Colour */
+  --color-paper: #F6F1E9;
+  --color-surface: #FFFCF7;
+  --color-subtle: #EFE7DB;
+  --color-border: #E1D6C6;
+  --color-ink: #231A14;
+  --color-muted: #6E6259;
+  --color-accent: #C8441F;
+  --color-on-accent: #FFFFFF;
+  --color-stage-light: #FBC79E;
+  --color-stage-deep: #EC7345;
+  --color-glow-cream: #FFE3B8;
+  --stage-gradient: linear-gradient(135deg, var(--color-stage-light) 0%, var(--color-stage-deep) 100%);
+
+  /* Type */
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-ui: "Geist", system-ui, sans-serif;
+  --text-display: 600 44px/1.05 var(--font-display);
+  --text-card-name: 600 34px/1.1 var(--font-display);
+  --text-body: 400 16px/1.5 var(--font-ui);
+  --text-input: 400 15px/1.4 var(--font-ui);
+  --text-label: 500 14px/1.4 var(--font-ui);
+  --text-small: 400 13px/1.45 var(--font-ui);
+  --text-button: 600 16px/1 var(--font-ui);
+  --tracking-display: -0.02em;
+
+  /* Space */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-12: 48px;
+  --space-16: 64px; --space-20: 80px;
+
+  /* Shape */
+  --radius-input: 12px;
+  --radius-button: 14px;
+  --radius-chip: 16px;
+  --radius-card: 28px;
+  --radius-stage: 28px;
+  --radius-pill: 999px;
+
+  /* Depth */
+  --shadow-card: 0 30px 70px rgb(35 26 20 / 0.16);
+  --glow-blur: 140px;
+
+  /* Layout */
+  --form-column: 576px;
+  --form-width: 432px;
+  --card-width: 400px;
+}
